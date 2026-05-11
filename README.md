@@ -20,6 +20,11 @@ O repositório contém dois projetos independentes:
 curl -fsSL https://bun.sh/install | bash
 ```
 
+```powershell
+# Windows (PowerShell)
+powershell -c "irm bun.sh/install.ps1 | iex"
+```
+
 Após a instalação, reinicie o terminal ou execute `source ~/.bashrc` (ou `~/.zshrc`) para carregar o comando `bun`.
 
 Verifique a instalação:
